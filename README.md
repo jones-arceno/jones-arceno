@@ -20,7 +20,7 @@ package main
 import "fmt"
 
 func main() {
-    fmt.Println("Hello! I'm Pedro.")
+    fmt.Println("Ola, sou o Jones!")
     fmt.Println("Developer passionate about technology.")
     fmt.Println("Currently focused on backend development.")
 }
