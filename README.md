@@ -1,13 +1,10 @@
-# 👨‍💻 Jones Arceno | Developer
+#  Jones Arceno | Software Developer
 
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=200&section=header&text=Hello,%20World!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Building%20Ideas%20Into%20Code&descAlignY=55&descSize=16" width="100%" />
 
-  **Building things, learning every day, and turning ideas into reality.**
-
-  [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO)
-
+ 
 </div>
 
 ---
