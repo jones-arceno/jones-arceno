@@ -12,29 +12,7 @@
 
 ---
 
-## `whoami`
 
-```go
-package main
-
-import "fmt"
-
-func main() {
-    fmt.Println("Ola, sou o Jones!")
-    fmt.Println("Developer passionate about technology.")
-    fmt.Println("Currently focused on backend development.")
-}
-```
-
-- 💻 Interested in backend development and software engineering.
-- 🚀 Building projects with Go and PostgreSQL.
-- 🔌 Exploring electronics and Arduino.
-- 📚 Always learning something new.
-- 🎯 Goal: become a better developer every day.
-
-## ⚡ Tech Stack
-
-<div align="center">
 
 ### Languages & Development
 
