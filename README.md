@@ -38,7 +38,9 @@ func main() {
 
 ### Languages & Development
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,html,css" />
+[![My Skills](https://skillicons.dev/icons?i=cpp,css,express,html,js,java,spring&theme=dark)](https://skillicons.dev)
+
+<img src="https://skillicons.dev/icons?i=cpp,css,express,html,js,java,spring&theme=dark" />
 
 ### Database & Tools
 
