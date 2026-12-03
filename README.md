@@ -40,7 +40,6 @@ func main() {
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,css,express,html,js,java,spring&theme=dark)](https://skillicons.dev)
 
-<img src="https://skillicons.dev/icons?i=cpp,css,express,html,js,java,spring&theme=dark" />
 
 ### Database & Tools
 
